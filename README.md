@@ -24,7 +24,7 @@ Open terminal and try execute some kali linux commands
 
 Find out the ip address of the attackers system
 ## OUTPUT:
-<img width="762" height="558" alt="image" src="https://github.com/user-attachments/assets/464e1627-0847-4ccf-8375-840301b3892f" />
+<img width="873" height="602" alt="Screenshot 2026-12-08 082105" src="https://github.com/user-attachments/assets/e9d98d09-174b-47c8-bc6a-b5dfda17384e" />
 
 
 Invoke msfconsole:
